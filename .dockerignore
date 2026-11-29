@@ -1,0 +1,14 @@
+.env
+.env.*
+.git
+.venv
+venv
+__pycache__
+*.pyc
+traces.jsonl
+reports/
+outbox/
+data/
+artefacts/
+cases/
+docs/

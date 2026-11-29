@@ -1,0 +1,21 @@
+{
+  "name": "Tender Desk",
+  "promise": "Paste a tender. Get a bid or no-bid call, a fit score and the reasons.",
+  "user": "Priya, bid manager at a 40-person engineering firm",
+  "placeholder": "Paste the tender summary here.",
+  "examples": [
+    "Riverbend Academy Trust wants its boiler plant replaced at two schools in the Northern region. Budget 650,000. Bids are due in 15 working days. Damages are capped at 10% of contract value.",
+    "Harbour City Airport wants a full terminal cooling replacement. Budget 12 million. Bids are due in 30 working days."
+  ],
+  "budget": {
+    "max_rounds": 6,
+    "max_tokens": 30000
+  },
+  "guards": {
+    "retrieved_passages": false
+  },
+  "price_per_million_tokens": {
+    "in": 0,
+    "out": 0
+  }
+}

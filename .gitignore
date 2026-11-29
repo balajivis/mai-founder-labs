@@ -1,0 +1,22 @@
+# keys
+.env
+.env.*
+!.env.example
+
+# python
+.venv/
+venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# what running the kit leaves behind
+traces.jsonl
+*.traces.jsonl
+reports/
+outbox/
+data/
+
+.DS_Store

@@ -1,0 +1,5 @@
+openai>=1.40
+python-dotenv>=1.0
+rich>=13.7
+# Optional. Only if your corpus has PDFs:  pip install pypdf
+# The page, the retrieval and the harness use the standard library. No local models.

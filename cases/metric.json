@@ -1,0 +1,8 @@
+{
+  "metric": "Hours Priya spends each Monday deciding which tenders to bid for",
+  "today": "4 h",
+  "target": "45 min",
+  "measured_with_the_user": "Priya times one Monday shortlist done with the product, and compares it with her last four Mondays without it.",
+  "run_number": "pass_rate",
+  "pass_rule": "The call (bid or no-bid) matches what good looks like. A no-bid names the deal-breaker that applies. A bid gives a fit score on the right side of 70. Reasons rest on the firm's rules or a past bid, not on guesses."
+}
